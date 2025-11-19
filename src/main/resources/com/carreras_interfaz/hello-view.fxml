@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="12.0" xmlns:fx="http://javafx.com/fxml" fx:controller="com.carreras_interfaz.HelloController" style="-fx-background-color: #001a33; -fx-font-family: 'Arial Black';">
+    <padding>
+        <Insets bottom="16.0" left="16.0" right="16.0" top="16.0"/>
+    </padding>
+
+    <Label text="CARRERA DE BUSEH" style="-fx-font-size:20px; -fx-text-fill: white;"/>
+
+    <Label text="Cada '-' son 100 metros de recorrido" style="-fx-font-size:11px; -fx-text-fill: #c0c0c0;"/>
+
+    <Separator prefWidth="300"/>
+
+    <VBox alignment="CENTER" spacing="10.0" prefWidth="450" maxWidth="450">
+
+        <VBox spacing="4.0" prefWidth="350" maxWidth="350"
+              style="-fx-background-color: #000000; -fx-padding: 8; -fx-border-color: #ffffff; -fx-border-radius: 4; -fx-background-radius: 4;">
+            <Label text="Podio" style="-fx-font-size:13px; -fx-text-fill: white; -fx-alignment: center;" prefWidth="350"/>
+            <Label fx:id="podioLabel" style="-fx-font-size: 13px; -fx-text-fill: white; -fx-alignment: top-left;" prefWidth="350"/>
+        </VBox>
+
+        <Separator prefWidth="300"/>
+
+        <VBox spacing="6.0" alignment="CENTER" prefWidth="350" maxWidth="350" style="-fx-background-color: #000000; -fx-padding: 10; -fx-border-color: #ffffff; -fx-border-radius: 4; -fx-background-radius: 4;">
+            <Label fx:id="pista1" prefWidth="350" style="-fx-font-size:18px; -fx-text-fill: white; -fx-alignment: center;"/>
+            <Label fx:id="pista2" prefWidth="350" style="-fx-font-size:18px; -fx-text-fill: white; -fx-alignment: center;"/>
+            <Label fx:id="pista3" prefWidth="350" style="-fx-font-size:18px; -fx-text-fill: white; -fx-alignment: center;"/>
+            <Label fx:id="pista4" prefWidth="350" style="-fx-font-size:18px; -fx-text-fill: white; -fx-alignment: center;"/>
+        </VBox>
+    </VBox>
+
+    <HBox alignment="CENTER" spacing="8.0">
+        <Button text="Iniciar carrera" onAction="#onHelloButtonClick" prefWidth="180" style="-fx-font-size:14px; -fx-text-fill: white; -fx-background-color: #00aa00;"/>
+    </HBox>
+</VBox>
